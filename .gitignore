@@ -1,0 +1,19 @@
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Playwright artifacts
+test-results/
+playwright-report/
+videos/
+traces/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# OneDrive temp files
+~$*
